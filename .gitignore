@@ -1,0 +1,6 @@
+# This repository is public, so only the two web pages go in it.
+# The app, the notes and the test photos stay on this Mac.
+/*
+!/.gitignore
+!/privacy-policy.html
+!/support.html
